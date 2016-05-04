@@ -1,1 +1,3 @@
-Welcome to the qsAPI wiki!
+Scripts useful using qsAPI
+
+Welcome your routines ;-)
