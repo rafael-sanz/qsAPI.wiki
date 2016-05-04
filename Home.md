@@ -1,3 +1,3 @@
-Scripts useful using qsAPI
+Useful utility scripts using qsAPI
 
 Welcome your routines ;-)
